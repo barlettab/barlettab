@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Barbara Barletta 👋</h1>
-<h3 align="center">Data Analyst @ BRB | Machine Learning & Model Monitoring | Open to Remote Roles</h3>
+<h3 align="center">Data Analyst (Intern) @ BRB | Machine Learning & Model Monitoring | Open to Remote Roles</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/barlettab/">
