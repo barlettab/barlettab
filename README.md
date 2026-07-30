@@ -21,36 +21,57 @@ I'm a Data Analyst Intern at **Banco de Brasília (BRB)**, where I focus on Mach
 
 I'm currently exploring new opportunities in **Data Analytics and Data Science**, with a focus on **remote roles**.
 
-- 🤖 Automated end-to-end ML model monitoring across 20+ Credit Risk model segments, Liquidity Risk (6 models), and IPCA — reducing processing time by **over 95%** through Python automation and a custom GUI tool.
-- 🧠 Led the development of a multi-agent AI architecture for preliminary model validation assessment, orchestrating 5+ specialized agents on Gemini Enterprise.
-- 📊 Design and redesign strategic Power BI dashboards using Power Query (M) and DAX for large-scale data transformation and reporting.
-- ✍️ I write about data science, machine learning, and analytics on [Medium](https://medium.com/@barlettabc).
+- Automated end-to-end ML model monitoring across 20+ Credit Risk model segments, Liquidity Risk (6 models), and IPCA — reducing processing time by **over 95%** through Python automation and a custom GUI tool.
+- Led the development of a multi-agent AI architecture for preliminary model validation assessment, orchestrating 5+ specialized agents on Gemini Enterprise.
+- Design and redesign strategic Power BI dashboards using Power Query (M) and DAX for large-scale data transformation and reporting.
+- I write about data science, machine learning, and analytics on [Medium](https://medium.com/@barlettabc).
 
 ---
 
 ### 🛠️ Tech Stack
 
+<table>
+<tr>
+<td valign="top" width="25%">
+
 **Languages & Data Analysis**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
 
+</td>
+<td valign="top" width="25%">
+
 **Machine Learning**
+
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Model%20Monitoring-brightgreen)
+![ML](https://img.shields.io/badge/Machine%20Learning-Model%20Monitoring-brightgreen)
+
+</td>
+<td valign="top" width="25%">
 
 **BI & Data Visualization**
+
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white)
 
+</td>
+<td valign="top" width="25%">
+
 **Tools & Infrastructure**
+
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![Hadoop](https://img.shields.io/badge/Hadoop%2FHive-66CCFF?style=flat&logo=apachehadoop&logoColor=black)
+
+</td>
+</tr>
+</table>
 
 ---
 
