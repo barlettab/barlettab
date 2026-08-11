@@ -28,6 +28,19 @@ I'm currently exploring new opportunities in **Data Analytics and Data Science**
 
 ---
 
+### 💼 Professional Experience — Selected Work
+
+> Selected initiatives from my experience at **Banco de Brasília (BRB)**. Details are intentionally presented at a high level due to the proprietary nature of internal systems and data.
+
+| Initiative                         | Description                                                                                                                                                                                                                                                                                                                                                                                     |
+| ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **ML Model Monitoring Automation** | Automated end-to-end monitoring workflows across 20+ Credit Risk model segments, 6 Liquidity Risk models, and IPCA using Python, Hive, APIs, and a custom GUI tool. Developed automated chart generation and scripts to embed analytical outputs directly into **Word reports**, reducing processing time by **over 95%**.                                                                      |
+| **AI-Assisted Model Validation**   | Led the development of a **6-agent architecture** for preliminary model validation assessment on Gemini Enterprise. The workflow includes agents for document eligibility assessment and solution classification (model vs. methodology), **3 independent specialist agents** for technical assessment, and a final agent responsible for generating the **Technical Assessment Report (TAP)**. |
+| **Risk Analytics & Power BI** | Built and redesigned **3 strategic Power BI dashboards** covering **Liquidity Risk, RWACPAD, and IPCA (12-month and monthly views)**. Used Power Query (M) and DAX to support model monitoring, risk analysis, and reporting, while designing the dashboards for efficient recurring updates and maintenance. |
+
+
+---
+
 ### 🛠️ Tech Stack
 
 <table>
@@ -99,6 +112,7 @@ I'm currently exploring new opportunities in **Data Analytics and Data Science**
 
 * **AWS** — Cloud Practitioner Essentials
 * **SQL** — freeCodeCamp SQL course
+
 ---
 
 ### 📝 Latest Articles
