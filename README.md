@@ -110,7 +110,7 @@ I'm currently exploring new opportunities in **Data Analytics and Data Science**
 
 ### 📚 Currently Learning
 
-* **AWS** — Cloud Practitioner Essentials
+* **Hugging Face** —  AI Agents Course
 * **SQL** — freeCodeCamp SQL course
 
 ---
