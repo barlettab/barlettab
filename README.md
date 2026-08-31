@@ -110,6 +110,7 @@ I'm currently exploring new opportunities in **Data Analytics and Data Science**
 
 ### 📚 Currently Learning
 
+* **DataTalksClub** — 	Data Engineering Zoomcamp  
 * **Hugging Face** —  AI Agents Course
 * **SQL** — freeCodeCamp SQL course
 
